@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!-- viewport-fit=cover: отступы под вырез даёт react-native-safe-area-context.
+         interactive-widget=resizes-content: клавиатура на Android ужимает
+         приложение, а не перекрывает поле ввода. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <title>Лапа</title>
+    <meta name="description" content="Профиль питомца, расчёт энергии и разбор состава корма." />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Лапа" />
+    <meta name="theme-color" content="#F5F0E8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#070922" media="(prefers-color-scheme: dark)" />
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+        background: #f5f0e8;
+      }
+      @media (prefers-color-scheme: dark) {
+        html,
+        body {
+          background: #070922;
+        }
+      }
+      body {
+        overflow: hidden;
+        overscroll-behavior: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+      /* Фокус и так видно по рамке поля — браузерная обводка прямоугольником
+         вокруг скруглённого поля выглядит криво. */
+      input:focus, textarea:focus, input:focus-visible, textarea:focus-visible { outline: none; }
+      #root {
+        display: flex;
+        position: fixed;
+        inset: 0;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>Для Лапы нужен JavaScript.</noscript>
+    <div id="root"></div>
+  </body>
+</html>

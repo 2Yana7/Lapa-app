@@ -1,0 +1,40 @@
+// иконки по одной: импорт из корня "lucide-react-native" тянет в бандл все
+// ~1500 иконок (Metro не вырезает неиспользуемое). Новую иконку добавляйте сюда
+export type { LucideIcon } from "lucide-react-native";
+
+export { default as Activity } from "lucide-react-native/icons/activity";
+export { default as Bell } from "lucide-react-native/icons/bell";
+export { default as BookOpen } from "lucide-react-native/icons/book-open";
+export { default as CalendarDays } from "lucide-react-native/icons/calendar-days";
+export { default as Camera } from "lucide-react-native/icons/camera";
+export { default as Check } from "lucide-react-native/icons/check";
+export { default as ChevronDown } from "lucide-react-native/icons/chevron-down";
+export { default as ChevronRight } from "lucide-react-native/icons/chevron-right";
+export { default as ChevronUp } from "lucide-react-native/icons/chevron-up";
+export { default as Circle } from "lucide-react-native/icons/circle";
+export { default as CircleMinus } from "lucide-react-native/icons/circle-minus";
+export { default as Eye } from "lucide-react-native/icons/eye";
+export { default as EyeOff } from "lucide-react-native/icons/eye-off";
+export { default as FlaskConical } from "lucide-react-native/icons/flask-conical";
+export { default as History } from "lucide-react-native/icons/rotate-ccw-clock";
+export { default as HeartPulse } from "lucide-react-native/icons/heart-pulse";
+export { default as ImagePlus } from "lucide-react-native/icons/image-plus";
+export { default as Link2 } from "lucide-react-native/icons/link-2";
+export { default as LogOut } from "lucide-react-native/icons/log-out";
+export { default as Maximize2 } from "lucide-react-native/icons/maximize-2";
+export { default as Minimize2 } from "lucide-react-native/icons/minimize-2";
+export { default as PawPrint } from "lucide-react-native/icons/paw-print";
+export { default as Pencil } from "lucide-react-native/icons/pencil";
+export { default as Plus } from "lucide-react-native/icons/plus";
+export { default as RotateCcw } from "lucide-react-native/icons/rotate-ccw";
+export { default as RotateCw } from "lucide-react-native/icons/rotate-cw";
+export { default as ScanText } from "lucide-react-native/icons/scan-text";
+export { default as Search } from "lucide-react-native/icons/search";
+export { default as Scale } from "lucide-react-native/icons/scale";
+export { default as Star } from "lucide-react-native/icons/star";
+export { default as Trash } from "lucide-react-native/icons/trash";
+export { default as UserRound } from "lucide-react-native/icons/user-round";
+export { default as Utensils } from "lucide-react-native/icons/utensils";
+export { default as X } from "lucide-react-native/icons/x";
+export { default as ZoomIn } from "lucide-react-native/icons/zoom-in";
+export { default as ZoomOut } from "lucide-react-native/icons/zoom-out";

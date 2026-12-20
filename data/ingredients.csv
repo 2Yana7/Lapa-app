@@ -1,0 +1,131 @@
+ingredient,category
+курица,animal_protein
+дегидрированное мясо курицы,animal_protein
+свежее мясо индейки,animal_protein
+мука из индейки,animal_protein
+говядина,animal_protein
+сушеная говядина,animal_protein
+ягненок,animal_protein
+мука из мяса ягненка,animal_protein
+лосось,animal_protein
+дегидрированный лосось,animal_protein
+тунец,animal_protein
+рыбная мука,animal_protein
+утиное мясо,animal_protein
+кролик,animal_protein
+свинина,animal_protein
+гидролизованный животный белок,animal_protein
+гороховый протеин,plant_protein
+картофельный белок,plant_protein
+соевый белок,plant_protein
+соевый изолят,plant_protein
+кукурузный глютен,plant_protein
+пшеничный глютен,plant_protein
+белок люпина,plant_protein
+чечевичный белок,plant_protein
+горох,plant_protein
+чечевица,plant_protein
+нут,plant_protein
+соя,plant_protein
+растительный белковый экстракт,plant_protein
+бобовый протеин,plant_protein
+рис,grain
+бурый рис,grain
+ячмень,grain
+овес,grain
+пшеница,grain
+кукуруза,grain
+просо,grain
+сорго,grain
+гречка,grain
+ржаная мука,grain
+рисовая мука,grain
+кукурузная мука,grain
+овсяные хлопья,grain
+цельнозерновой ячмень,grain
+куриный жир,fat
+рыбий жир,fat
+лососевое масло,fat
+подсолнечное масло,fat
+рапсовое масло,fat
+льняное масло,fat
+масло бурачника,fat
+говяжий жир,fat
+животный жир,fat
+кокосовое масло,fat
+оливковое масло,fat
+утиный жир,fat
+масло криля,fat
+растительное масло,fat
+свекольный жом,fiber
+сушеная мякоть свеклы,fiber
+целлюлоза,fiber
+растительная клетчатка,fiber
+псиллиум,fiber
+оболочка семян подорожника,fiber
+яблочная пульпа,fiber
+гороховая клетчатка,fiber
+морковная клетчатка,fiber
+лигноцеллюлоза,fiber
+инулин,fiber
+сушеный цикорий,fiber
+рисовые отруби,fiber
+пшеничные отруби,fiber
+витамин a,vitamin_mineral
+витамин d3,vitamin_mineral
+витамин e,vitamin_mineral
+витамин b12,vitamin_mineral
+биотин,vitamin_mineral
+цинк,vitamin_mineral
+железо,vitamin_mineral
+медь,vitamin_mineral
+марганец,vitamin_mineral
+селен,vitamin_mineral
+кальций,vitamin_mineral
+фосфор,vitamin_mineral
+йод,vitamin_mineral
+хлорид калия,vitamin_mineral
+антиоксиданты,additive
+консерванты,additive
+сорбат калия,additive
+пропионат кальция,additive
+лимонная кислота,additive
+натуральный ароматизатор,additive
+краситель,additive
+экстракт розмарина,additive
+токоферолы,additive
+камедь рожкового дерева,additive
+ксантановая камедь,additive
+каррагинан,additive
+юcca шидигера,additive
+бентонит,additive
+пивные дрожжи,other
+яичный порошок,other
+сушеное яблоко,other
+морковь,other
+тыква,other
+клюква,other
+черника,other
+шпинат,other
+петрушка,other
+таурин,other
+глюкозамин,other
+хондроитин,other
+экстракт зеленогубого моллюска,other
+пребиотики,other
+пшеничная клейковина,plant_protein
+кукурузная клейковина,plant_protein
+дегидратированные белки животного происхождения,animal_protein
+дегидратированный белок птицы,animal_protein
+гидролизат белков животного происхождения,animal_protein
+животные жиры,fat
+растительная клетчатка,fiber
+рыбий жир,fat
+минеральные вещества,vitamin_mineral
+соевое масло,fat
+экстракт цикория,fiber
+фруктоолигосахариды,fiber
+гидролизат дрожжей,other
+мука из мякоти зеленогубого моллюска,other
+экстракт бархатцев,additive
+гидролизат из хряща,other

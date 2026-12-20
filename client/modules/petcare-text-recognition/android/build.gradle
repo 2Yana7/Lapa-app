@@ -1,0 +1,23 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+dependencies {
+  // Модель в APK: первый проход работает без скачивания через Google Play.
+  implementation 'com.google.mlkit:text-recognition:16.0.1'
+}
+
+group = 'expo.modules.petcaretextrecognition'
+version = '0.1.0'
+
+android {
+  namespace "expo.modules.petcaretextrecognition"
+  defaultConfig {
+    versionCode 1
+    versionName "0.1.0"
+  }
+  lintOptions {
+    abortOnError false
+  }
+}

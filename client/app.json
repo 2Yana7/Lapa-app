@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Лапа",
+    "slug": "petcare",
+    "version": "0.3.1",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "petcare",
+    "userInterfaceStyle": "automatic",
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.coco.petcare"
+    },
+    "android": {
+      "package": "com.coco.petcare",
+      "permissions": [
+        "android.permission.CAMERA"
+      ],
+      "versionCode": 8
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./public/icons/icon-192.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "@react-native-community/datetimepicker",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Лапа использует галерею, чтобы выбрать фото этикетки корма",
+          "cameraPermission": "Лапа использует камеру, чтобы сфотографировать этикетку корма"
+        }
+      ],
+      "./plugins/withReleaseSigning"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
