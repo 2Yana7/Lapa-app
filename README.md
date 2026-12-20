@@ -1,27 +1,42 @@
-# Lapa
+# Лапа
 
-Lapa is a web app for managing pet profiles, tracking weight and care, planning meals, and analyzing pet food. The interface is currently in Russian.
+«Лапа» — веб-приложение для ухода за кошками и собаками. В нём можно вести профили питомцев, следить за весом, планировать кормления и анализировать состав корма.
 
-![Lapa's food analysis screen showing the result, recognized data, and missing information](docs/images/food-analysis.jpg)
+![Отчёт об анализе корма с итогом проверки и списком недостающих данных](docs/images/food-analysis.jpg)
 
-## What you can do
+## Что можно делать в приложении
 
-- Keep separate profiles for cats and dogs, with weight history and care notes.
-- Plan meals, calculate portions from the food's calorie density, and add feeding reminders to the care journal.
-- Add a food from a product URL or enter the label by hand, then review the extracted information.
-- Run a general food analysis or check how the food fits a specific pet. The report explains which checks passed, flags restrictions, and lists missing data.
+- **Вести профиль питомца.** Хранить сведения о возрасте, весе, активности, аллергиях и особенностях здоровья.
+- **Следить за весом.** Добавлять взвешивания и смотреть, как меняется вес на графике.
+- **Планировать питание.** Рассчитывать ориентировочные порции по калорийности корма и добавлять напоминания о кормлении.
+- **Вести журнал здоровья.** Планировать события, отмечать выполненные и просматривать записи в календаре.
+- **Анализировать корм.** Загружать данные по ссылке или вводить их вручную. Отчёт показывает, какие проверки прошёл корм, где есть ограничения и каких сведений не хватает.
 
-## How food analysis works
+## Интерфейс
 
-1. **Import.** Django extracts the text from a product page. If a language model is configured, it can turn that text into structured fields. Pydantic validates the response, and the app opens an editable draft. A rule-based parser provides a fallback.
-2. **Classify.** Character-level TF-IDF and logistic regression in scikit-learn assign ingredients to categories such as animal protein, fat, and fiber. Explicit rules cover known ingredient names.
-3. **Evaluate.** The rules engine checks ingredients and declared nutrients against the selected pet's profile. The report explains the result and identifies gaps in the source data.
+| Профиль питомца | Динамика веса |
+| --- | --- |
+| ![Профиль кошки Миры с весом, активностью и суточным ориентиром энергии](docs/images/pet-profile.jpg) | ![График веса питомца с двумя измерениями](docs/images/weight-history.jpg) |
 
-The backend uses **Django REST Framework** with SQLite for local development and optional PostgreSQL. The frontend uses **TypeScript, React Native and Expo Router**.
+| Рацион и расписание кормлений | Журнал здоровья |
+| --- | --- |
+| ![Сохранённый рацион с суточной порцией и временем кормлений](docs/images/feeding-plan.jpg) | ![Календарь журнала и выполненная запись о кормлении](docs/images/care-journal.jpg) |
 
-## Run locally
+| Справочник |
+| --- |
+| ![Раздел справочника со статьями о питании, весе и здоровье](docs/images/knowledge-base.jpg) |
 
-Requires Python 3.13 and Node.js with npm. From the project root in PowerShell, run:
+## Как устроен анализ корма
+
+1. **Импорт.** Сервер извлекает текст карточки товара. При настроенном доступе языковая модель заполняет структурированные поля, а Pydantic проверяет формат ответа. При сбое используется разбор по шаблонам. Перед анализом данные можно исправить вручную.
+2. **Классификация.** Модель на scikit-learn определяет категории ингредиентов с помощью TF-IDF по символьным фрагментам и логистической регрессии. Для однозначных терминов используются правила.
+3. **Оценка.** Отдельный модуль проверяет состав и питательные показатели с учётом выбранного питомца. Отчёт объясняет, какие правила сработали и какие выводы ограничены доступными данными.
+
+Сервер написан на **Python и Django REST Framework**. Для локального запуска используется SQLite, также поддерживается PostgreSQL. Интерфейс написан на **TypeScript с React Native и Expo Router**.
+
+## Локальный запуск
+
+Понадобятся Python 3.13 и Node.js с npm. В корне проекта откройте PowerShell и выполните:
 
 ```powershell
 py -3.13 -m venv .venv
@@ -33,7 +48,7 @@ Copy-Item .env.example .env
 .\.venv\Scripts\python.exe manage.py runserver
 ```
 
-In a second terminal:
+Во втором терминале:
 
 ```powershell
 Set-Location client
@@ -42,10 +57,10 @@ Copy-Item .env.example .env
 npm run web
 ```
 
-Open [localhost:8081](http://localhost:8081) and sign in with the username and password created above. The sample configuration uses SQLite. For local sign-up, set `LEGAL_DEMO_MODE=true` in the server's `.env`. With SMTP unset, verification codes appear in the backend console. For LLM-assisted import, add a provider key to the server's `.env`.
+Откройте [localhost:8081](http://localhost:8081) и войдите с логином и паролем, которые задали при создании пользователя. Для проверки регистрации включите `LEGAL_DEMO_MODE=true` в серверном `.env`. Если SMTP не настроен, коды подтверждения будут видны в консоли сервера. Для импорта с помощью языковой модели добавьте ключ провайдера в серверный `.env`.
 
-## More about the project
+## Документация
 
-- [Ingredient classifier and its limitations](docs/ml-model.md)
-- [Food analysis rules and sources](docs/evidence-based-food-analysis.md)
-- [How the compatibility score is calculated](docs/recommendation-scoring.md)
+- [Модель классификации ингредиентов](docs/ml-model.md)
+- [Правила анализа состава и источники](docs/evidence-based-food-analysis.md)
+- [Расчёт индекса совместимости](docs/recommendation-scoring.md)
